@@ -1,3 +1,5 @@
+<img src="cover.png" width="70%">
+
 # Cat vs Dog Image Classifier
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
@@ -6,6 +8,8 @@
 [![Maintained](https://img.shields.io/badge/maintained-yes-brightgreen)]
 
 Python project for training a cat-vs-dog image classifier from folder-based raw image data, evaluating the model, visualizing performance, and predicting a new image.
+This project is not a simple model training script, but a full end-to-end deep learning pipeline including data preprocessing, training, evaluation, visualization, and real-world inference.
+This project implements a deep learning-based image classification pipeline using MobileNetV2 (CNN) to classify cat and dog images with high accuracy.
 
 Author: Yirang Jung  
 License: Apache License 2.0
@@ -161,3 +165,5 @@ You can modify these values inside `train_cat_dog_from_raw_data_and_predict_viz_
 ## License
 
 This project is licensed under the Apache License 2.0. See the `LICENSE` file for details.
+All images and visual materials in this repository are protected by copyright. Unauthorized use, reproduction, or distribution is prohibited.
+
