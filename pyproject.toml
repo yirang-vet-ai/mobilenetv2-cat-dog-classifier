@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cat-dog-image-classifier"
+version = "0.1.0"
+description = "TensorFlow-based cat-vs-dog image classifier with training, evaluation, visualization, and single-image prediction."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Yirang Jung" }
+]
+keywords = ["computer-vision", "tensorflow", "image-classification", "cat", "dog", "mobilenetv2"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+dependencies = [
+  "numpy>=1.24",
+  "matplotlib>=3.8",
+  "tensorflow>=2.15"
+]
+
+[tool.setuptools]
+include-package-data = true
+py-modules = ["train_cat_dog_from_raw_data_and_predict_viz_final"]
