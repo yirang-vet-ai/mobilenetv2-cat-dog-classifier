@@ -12,7 +12,7 @@ This project is not a simple model training script, but a full end-to-end deep l
 This project implements a deep learning-based image classification pipeline using MobileNetV2 (CNN) to classify cat and dog images with high accuracy.
 
 Author: Yirang Jung  
-License: Apache License 2.0
+All right is reserved.
 
 ## Overview
 
@@ -164,6 +164,6 @@ You can modify these values inside `train_cat_dog_from_raw_data_and_predict_viz_
 
 ## License
 
-This project is licensed under the Apache License 2.0. See the `LICENSE` file for details.
+All right is reserved.
 All images and visual materials in this repository are protected by copyright. Unauthorized use, reproduction, or distribution is prohibited.
 
